@@ -10,13 +10,13 @@ Welcome to the Project-Ocondat wiki!
   * Geisoleerde kpv
   * Ribcasettevloer 
 * Kozijnen
-** Reynaers
-** Schuco
-* Storax libs
-** 3D pootjes vloer
+  * Reynaers
+  * Schuco
+  * Storax libs
+* 3D pootjes vloer
 
 * Data
-** Steel profiles NL
-** Steel profiles UK
-** Steel profiles 
+  * Steel profiles NL
+  * Steel profiles UK
+  * Steel profiles 
 
